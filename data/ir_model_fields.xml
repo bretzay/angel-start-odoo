@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="description_tous_les_0f139be8-7f23-4d6f-84f1-348c52f739a3" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">char</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Description</field>
+    <field name="model">x_tous_les_previsionne</field>
+    <field name="model_id" ref="tous_les_previsionne_b1408560-20da-449b-9dac-9d50f86f42b4"/>
+    <field name="name">x_name</field>
+    <field name="on_delete" eval="False"/>
+    <field name="required" eval="True"/>
+    <field name="translate">standard</field>
+  </record>
+  <record id="actif_tous_les_previ_13f28001-3f84-445d-8a1c-0de8e0c5c663" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">boolean</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Actif</field>
+    <field name="model">x_tous_les_previsionne</field>
+    <field name="model_id" ref="tous_les_previsionne_b1408560-20da-449b-9dac-9d50f86f42b4"/>
+    <field name="name">x_active</field>
+    <field name="on_delete" eval="False"/>
+  </record>
+  <record id="sequence_tous_les_pr_5410b127-18d9-4957-a883-35a2d3d15ed4" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">integer</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Séquence</field>
+    <field name="model">x_tous_les_previsionne</field>
+    <field name="model_id" ref="tous_les_previsionne_b1408560-20da-449b-9dac-9d50f86f42b4"/>
+    <field name="name">x_studio_sequence</field>
+    <field name="on_delete" eval="False"/>
+  </record>
+  <record id="sequence_tous_les_pr_3e68b053-5fa6-4c96-8f25-99da5b037a85" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">integer</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Séquence</field>
+    <field name="model">x_tous_les_previsionne_line_d8653</field>
+    <field name="model_id" ref="tous_les_previsionne_8171439a-9ee7-42a3-8274-d267820719c2"/>
+    <field name="name">x_studio_sequence</field>
+    <field name="on_delete" eval="False"/>
+  </record>
+  <record id="description_tous_les_9af9fd2b-4f7d-4ae1-9983-8e21e499c144" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">char</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Description</field>
+    <field name="model">x_tous_les_previsionne_line_d8653</field>
+    <field name="model_id" ref="tous_les_previsionne_8171439a-9ee7-42a3-8274-d267820719c2"/>
+    <field name="name">x_name</field>
+    <field name="on_delete" eval="False"/>
+    <field name="required" eval="True"/>
+    <field name="translate">standard</field>
+  </record>
+  <record id="tous_les_previsionne_882b5d14-3ced-4715-87cd-4cbd05ea30a2" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">many2one</field>
+    <field name="copied" eval="True"/>
+    <field name="model">x_tous_les_previsionne_line_d8653</field>
+    <field name="model_id" ref="tous_les_previsionne_8171439a-9ee7-42a3-8274-d267820719c2"/>
+    <field name="name">x_tous_les_previsionne_id</field>
+    <field name="relation">x_tous_les_previsionne</field>
+  </record>
+  <record id="description_previsio_41e04952-5001-411d-b76d-98628dfd4349" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">char</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Description</field>
+    <field name="model">x_previsionnel</field>
+    <field name="model_id" ref="previsionnel_3b71d8f0-6b2b-4918-9b98-b83a03705333"/>
+    <field name="name">x_name</field>
+    <field name="on_delete" eval="False"/>
+    <field name="required" eval="True"/>
+    <field name="translate">standard</field>
+  </record>
+</odoo>

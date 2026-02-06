@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="actif_tous_les_previ_54e0713d-bea2-48c8-8e04-93e188594151" model="ir.default" context="{'studio': True}">
+    <field name="field_id" ref="actif_tous_les_previ_13f28001-3f84-445d-8a1c-0de8e0c5c663"/>
+    <field name="json_value">true</field>
+  </record>
+  <record id="sequence_tous_les_pr_5718af30-67b9-403a-919e-38ba365e15a1" model="ir.default" context="{'studio': True}">
+    <field name="field_id" ref="sequence_tous_les_pr_5410b127-18d9-4957-a883-35a2d3d15ed4"/>
+    <field name="json_value">10</field>
+  </record>
+</odoo>

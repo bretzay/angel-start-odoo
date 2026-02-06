@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="tous_les_previsionne_d1d8badc-4570-4cc5-adc8-a8ac21404f18" model="ir.actions.act_window" context="{'studio': True}">
+    <field name="help"><![CDATA[<p class="o_view_nocontent_smiling_face">
+                    Voici votre nouvelle action.
+                </p>
+                <p>Par défaut, elle contient une vue liste et formulaire et éventuellement d'autres types de vues en fonction des options choisies pour votre modèle.
+                </p>
+                <p>
+                    Vous pouvez commencer à personnaliser ces écrans en cliquant sur l'icône Studio en haut à droite
+(vous pourrez également personnaliser ce message d'aide).
+                </p>
+            ]]></field>
+    <field name="name">Tous les prévisionnels</field>
+    <field name="res_model">x_tous_les_previsionne</field>
+  </record>
+  <record id="previsionnel_2654db77-502b-4ccb-a5e6-261c7a8c1e7b" model="ir.actions.act_window" context="{'studio': True}">
+    <field name="help"><![CDATA[<p class="o_view_nocontent_smiling_face">
+                    Voici votre nouvelle action.
+                </p>
+                <p>Par défaut, elle contient une vue liste et formulaire et éventuellement d'autres types de vues en fonction des options choisies pour votre modèle.
+                </p>
+                <p>
+                    Vous pouvez commencer à personnaliser ces écrans en cliquant sur l'icône Studio en haut à droite
+(vous pourrez également personnaliser ce message d'aide).
+                </p>
+            ]]></field>
+    <field name="name">Prévisionnel</field>
+    <field name="res_model">x_previsionnel</field>
+  </record>
+</odoo>

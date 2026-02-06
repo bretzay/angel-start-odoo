@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="angel_start_35e7bad1-7448-4a98-b0e9-91eb0b7b7650" model="ir.ui.menu" context="{'studio': True}">
+    <field name="name">Angel Start</field>
+    <field name="web_icon">fa fa-folder,#FBB130,#FFFFFF</field>
+  </record>
+  <record id="angel_start_tous_les_ed8a815d-eee1-4ce0-a55b-eb97688b4ce5" model="ir.ui.menu" context="{'studio': True}">
+    <field name="action" ref="tous_les_previsionne_d1d8badc-4570-4cc5-adc8-a8ac21404f18"/>
+    <field name="name">Tous les projets</field>
+    <field name="parent_id" ref="angel_start_35e7bad1-7448-4a98-b0e9-91eb0b7b7650"/>
+  </record>
+  <record id="angel_start_previsio_35f9aa2f-130d-4e11-9519-e2d297188f0a" model="ir.ui.menu" context="{'studio': True}">
+    <field name="action" ref="previsionnel_2654db77-502b-4ccb-a5e6-261c7a8c1e7b"/>
+    <field name="name">Prévisionnel</field>
+    <field name="parent_id" ref="angel_start_35e7bad1-7448-4a98-b0e9-91eb0b7b7650"/>
+    <field name="sequence">11</field>
+  </record>
+</odoo>

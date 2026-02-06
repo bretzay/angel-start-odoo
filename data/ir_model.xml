@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="tous_les_previsionne_b1408560-20da-449b-9dac-9d50f86f42b4" model="ir.model" context="{'studio': True}">
+    <field name="info"><![CDATA[ Main super-class for regular database-persisted Odoo models.
+
+    Odoo models are created by inheriting from this class::
+
+        class ResUsers(Model):
+            ...
+
+    The system will later instantiate the class once per database (on
+    which the class' module is installed).
+    ]]></field>
+    <field name="model">x_tous_les_previsionne</field>
+    <field name="name">Tous les prévisionnels</field>
+  </record>
+  <record id="tous_les_previsionne_8171439a-9ee7-42a3-8274-d267820719c2" model="ir.model" context="{'studio': True}">
+    <field name="info"><![CDATA[ Main super-class for regular database-persisted Odoo models.
+
+    Odoo models are created by inheriting from this class::
+
+        class ResUsers(Model):
+            ...
+
+    The system will later instantiate the class once per database (on
+    which the class' module is installed).
+    ]]></field>
+    <field name="model">x_tous_les_previsionne_line_d8653</field>
+    <field name="name">tous_les_previsionne_line</field>
+  </record>
+  <record id="previsionnel_3b71d8f0-6b2b-4918-9b98-b83a03705333" model="ir.model" context="{'studio': True}">
+    <field name="info"><![CDATA[ Main super-class for regular database-persisted Odoo models.
+
+    Odoo models are created by inheriting from this class::
+
+        class ResUsers(Model):
+            ...
+
+    The system will later instantiate the class once per database (on
+    which the class' module is installed).
+    ]]></field>
+    <field name="model">x_previsionnel</field>
+    <field name="name">Prévisionnel</field>
+  </record>
+</odoo>

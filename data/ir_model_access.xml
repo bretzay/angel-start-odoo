@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="tous_les_previsionne_819704b8-39ba-4010-a625-0b9a245adde0" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_system"/>
+    <field name="model_id" ref="tous_les_previsionne_b1408560-20da-449b-9dac-9d50f86f42b4"/>
+    <field name="name">Tous les prévisionnels group_system</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_unlink" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+  <record id="tous_les_previsionne_9562e83f-f2cb-4a44-835f-7256c0695422" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_user"/>
+    <field name="model_id" ref="tous_les_previsionne_b1408560-20da-449b-9dac-9d50f86f42b4"/>
+    <field name="name">Tous les prévisionnels group_user</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+  <record id="tous_les_previsionne_87aa2e4f-e504-40c6-b1bd-68a68b2a6fb0" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_system"/>
+    <field name="model_id" ref="tous_les_previsionne_8171439a-9ee7-42a3-8274-d267820719c2"/>
+    <field name="name">tous_les_previsionne_line group_system</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_unlink" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+  <record id="tous_les_previsionne_7f80597c-7438-4a57-860e-af8b13bff673" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_user"/>
+    <field name="model_id" ref="tous_les_previsionne_8171439a-9ee7-42a3-8274-d267820719c2"/>
+    <field name="name">tous_les_previsionne_line group_user</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+  <record id="previsionnel_group_s_d433811c-2a66-4e98-b0d0-175d22b2dbee" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_system"/>
+    <field name="model_id" ref="previsionnel_3b71d8f0-6b2b-4918-9b98-b83a03705333"/>
+    <field name="name">Prévisionnel group_system</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_unlink" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+  <record id="previsionnel_group_u_68c0a777-9298-4ba9-8840-985d5185e57f" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_user"/>
+    <field name="model_id" ref="previsionnel_3b71d8f0-6b2b-4918-9b98-b83a03705333"/>
+    <field name="name">Prévisionnel group_user</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+</odoo>

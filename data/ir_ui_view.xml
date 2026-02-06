@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="default_list_view_fo_800169e8-e5fb-4326-9d38-53c19197e0d6" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <list>
+        <field name="x_studio_sequence" widget="handle"/>
+        <field name="x_name"/>
+      </list>
+    </field>
+    <field name="model">x_tous_les_previsionne</field>
+    <field name="name">Default list view for x_tous_les_previsionne</field>
+    <field name="type">list</field>
+  </record>
+  <record id="default_form_view_fo_f51be2d9-81ca-4349-897c-caea3c5d9104" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <form>
+        <header/>
+        <sheet string="Tous les prévisionnels">
+          <widget name="web_ribbon" text="Archivé" bg_color="text-bg-danger" invisible="x_active"/>
+          <field name="x_active" invisible="1"/>
+          <div class="oe_title">
+            <h1>
+              <field name="x_name" required="1" placeholder="Name..."/>
+            </h1>
+          </div>
+          <group name="studio_group_911e15">
+            <group name="studio_group_911e15_left"/>
+            <group name="studio_group_911e15_right"/>
+          </group>
+          <notebook>
+            <page string="Details" name="lines">
+              <field name="x_tous_les_previsionne_line_ids_7677e"/>
+            </page>
+          </notebook>
+        </sheet>
+      </form>
+    </field>
+    <field name="model">x_tous_les_previsionne</field>
+    <field name="name">Default form view for x_tous_les_previsionne</field>
+    <field name="type">form</field>
+  </record>
+  <record id="default_search_view__949124bc-ef38-4830-845f-3a6875d9a0b8" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <search>
+        <field name="x_name"/>
+        <separator/>
+        <filter string="Archivé" name="archived_x_tous_les_previsionne" domain="[['x_active', '=', False]]"/>
+        <separator/>
+      </search>
+    </field>
+    <field name="model">x_tous_les_previsionne</field>
+    <field name="name">Default search view for x_tous_les_previsionne</field>
+    <field name="type">search</field>
+  </record>
+  <record id="default_list_view_fo_8a56d716-b86c-4b45-8d85-61ff69b76609" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <list editable="bottom" default_order="x_studio_sequence asc,id desc">
+        <field name="x_studio_sequence" widget="handle"/>
+        <field name="x_name"/>
+      </list>
+    </field>
+    <field name="model">x_tous_les_previsionne_line_d8653</field>
+    <field name="name">Default list view for x_tous_les_previsionne_line_d8653</field>
+    <field name="type">list</field>
+  </record>
+  <record id="default_form_view_fo_8e3c40cc-5626-4c86-926c-bd4c8c1e7c39" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <form>
+        <header/>
+        <sheet string="tous_les_previsionne_line">
+          <div class="oe_title">
+            <h1>
+              <field name="x_name" required="1" placeholder="Name..."/>
+            </h1>
+          </div>
+          <group name="studio_group_49b929">
+            <group name="studio_group_49b929_left"/>
+            <group name="studio_group_49b929_right"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+    <field name="model">x_tous_les_previsionne_line_d8653</field>
+    <field name="name">Default form view for x_tous_les_previsionne_line_d8653</field>
+    <field name="type">form</field>
+  </record>
+  <record id="default_search_view__67f149f7-9513-428b-bd8f-4bf2ff88d21b" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <search>
+        <field name="x_name"/>
+      </search>
+    </field>
+    <field name="model">x_tous_les_previsionne_line_d8653</field>
+    <field name="name">Default search view for x_tous_les_previsionne_line_d8653</field>
+    <field name="type">search</field>
+  </record>
+  <record id="odoo_studio_default__e9e3242a-1fb7-43f5-9877-72fe4e39a11e" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <data>
+        <xpath expr="/form//field[@name='x_tous_les_previsionne_line_ids_7677e']" position="replace"/>
+      </data>
+    </field>
+    <field name="inherit_id" ref="default_form_view_fo_f51be2d9-81ca-4349-897c-caea3c5d9104"/>
+    <field name="mode">extension</field>
+    <field name="model">x_tous_les_previsionne</field>
+    <field name="name">Odoo Studio: Default form view for x_tous_les_previsionne customization</field>
+    <field name="priority">99</field>
+    <field name="type">form</field>
+  </record>
+  <record id="default_list_view_fo_6666050d-e9f9-4060-b153-47f770f5c1b5" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <list default_order="id desc">
+        <field name="x_name"/>
+      </list>
+    </field>
+    <field name="model">x_previsionnel</field>
+    <field name="name">Default list view for x_previsionnel</field>
+    <field name="type">list</field>
+  </record>
+  <record id="default_form_view_fo_1d1cd065-2df2-4cc8-af81-6d40fdb38c75" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <form>
+        <header/>
+        <sheet string="Prévisionnel">
+          <div class="oe_title">
+            <h1>
+              <field name="x_name" required="1" placeholder="Name..."/>
+            </h1>
+          </div>
+          <group name="studio_group_d72d6f">
+            <group name="studio_group_d72d6f_left"/>
+            <group name="studio_group_d72d6f_right"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+    <field name="model">x_previsionnel</field>
+    <field name="name">Default form view for x_previsionnel</field>
+    <field name="type">form</field>
+  </record>
+  <record id="default_search_view__94cb32b5-2bc4-4f8b-9b2b-29002867b8cd" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <search>
+        <field name="x_name"/>
+      </search>
+    </field>
+    <field name="model">x_previsionnel</field>
+    <field name="name">Default search view for x_previsionnel</field>
+    <field name="type">search</field>
+  </record>
+</odoo>
